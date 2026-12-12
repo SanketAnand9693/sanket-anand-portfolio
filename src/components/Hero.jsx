@@ -38,11 +38,7 @@ function Hero() {
           <div className="col-lg-5">
             <div className="hero-visual mx-auto">
               <div className="hero-avatar">
-                <img
-                  src="../../public/images/sanket.jpg"
-                  className="hero-avatar"
-                  alt=""
-                />
+                <img src="/images/sanket.jpg" className="hero-avatar" alt="" />
               </div>
 
               <span className="floating-tag tag-java">Java</span>
