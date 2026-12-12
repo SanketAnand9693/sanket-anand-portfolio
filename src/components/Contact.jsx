@@ -87,7 +87,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <span>Email</span>
-                  <p>YOUR_EMAIL@example.com</p>
+                  <p>sanketanand2000@gmail.com</p>
                 </div>
               </div>
 
@@ -103,7 +103,7 @@ const Contact = () => {
 
               <div className="contact-socials">
                 <a
-                  href="https://github.com/YOUR_GITHUB_USERNAME"
+                  href="https://github.com/SanketAnand9693"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -112,7 +112,7 @@ const Contact = () => {
                 </a>
 
                 <a
-                  href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"
+                  href="https://www.linkedin.com/in/sanket-anand0202/"
                   target="_blank"
                   rel="noreferrer"
                 >

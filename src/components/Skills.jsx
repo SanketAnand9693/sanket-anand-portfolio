@@ -31,7 +31,7 @@ const skillCategories = [
   {
     title: "Testing & API Tools",
     icon: "🧪",
-    skills: ["Selenium", "TestNG", "JUnit", "Postman", "Manual Testing"],
+    skills: ["JUnit", "Postman"],
   },
   {
     title: "Development Tools",

@@ -12,7 +12,7 @@ const projects = [
       "JavaScript",
       "Bootstrap",
     ],
-    github: "",
+    github: "https://github.com/SanketAnand9693/transport-management-system",
     demo: "",
     number: "01",
   },
@@ -22,7 +22,7 @@ const projects = [
     description:
       "An expense tracking application that helps users record, organize and monitor their daily expenses through an interactive interface.",
     technologies: ["Java", "Spring Boot", "Angular", "REST APIs", "MySQL"],
-    github: "",
+    github: "https://github.com/SanketAnand9693/expense-tracker",
     demo: "",
     number: "02",
   },
@@ -39,19 +39,9 @@ const projects = [
       "Thymeleaf",
       "REST API",
     ],
-    github: "",
+    github: "https://github.com/SanketAnand9693/Watchlist-Application",
     demo: "",
     number: "03",
-  },
-  {
-    title: "Hostel Management System",
-    category: "Web Application",
-    description:
-      "A management application designed to organize hostel-related information and simplify routine administrative operations.",
-    technologies: ["Java", "JSP", "Servlets", "MySQL", "Bootstrap"],
-    github: "",
-    demo: "",
-    number: "04",
   },
 ];
 
