@@ -1,0 +1,18 @@
+.portfolio-navbar {
+  background: rgba(10, 10, 18, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #292536;
+}
+
+.navbar .nav-link {
+  color: #c4c4d4;
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #a78bfa;
+}
+
+.text-purple {
+  color: #a78bfa !important;
+}
