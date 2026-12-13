@@ -66,7 +66,7 @@ function About() {
               <div className="col-sm-6">
                 <div className="about-info">
                   <span className="info-label">Location</span>
-                  <span className="info-value">Patna, Bihar, India</span>
+                  <span className="info-value">Pune, Maharashtra, India</span>
                 </div>
               </div>
             </div>

@@ -83,7 +83,7 @@ const Contact = () => {
 
               <div className="contact-detail">
                 <div className="contact-detail-icon">
-                  <i className="bi bi-envelope"></i>
+                  <span class="bi bi-envelope">📩</span>
                 </div>
                 <div>
                   <span>Email</span>
@@ -93,7 +93,7 @@ const Contact = () => {
 
               <div className="contact-detail">
                 <div className="contact-detail-icon">
-                  <i className="bi bi-geo-alt"></i>
+                  <span class="bi bi-envelope">📍</span>
                 </div>
                 <div>
                   <span>Location</span>
