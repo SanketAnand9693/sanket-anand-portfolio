@@ -97,7 +97,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <span>Location</span>
-                  <p>Patna, Bihar, India</p>
+                  <p>Pune, Maharashtra, India</p>
                 </div>
               </div>
 
